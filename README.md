@@ -47,7 +47,9 @@
     * :octocat: [SignConnect - Graduation Project](https://github.com/SignConnect-EG).
     * [NeuroDetect | Brain Tumor Classification & Analysis System | Random Forest Algorithm, Final Year 1st Semester](https://github.com/AmrBedir/NeuroDetect_RandomForest).
     * [F-10 | smart wireless surveillance robot designed for warehouse & industrial monitoring, Final Year 2nd Semester](https://github.com/xkarimabdelaziz/F-10-Surveillance-Robot).
-
+    * [4th-year college Pattern Recognition course](https://github.com/AmrBedir/Pattern-Recognition-Course).
+    * [4th-year college Data Mining course: lab notebooks, section tasks, quizzes & an ML final project (pandas, scikit-learn, mlxtend)](https://github.com/AmrBedir/Data-Mining-Course).
+      
 * **Thanawya Amma _(High School)_ - Scientific Section** (2019 - 2022)
   
   *Graduated by Grade: **88.29%***
